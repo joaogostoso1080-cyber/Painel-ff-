@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<body style="background:black;color:white;text-align:center;">
+
+<h2>LOGIN</h2>
+
+<input id="user" placeholder="Usuário"><br><br>
+<input id="pass" type="password" placeholder="Senha"><br><br>
+
+<button onclick="entrar()">Entrar</button>
+
+<div id="painel" style="display:none;">
+<h2>PAINEL ATIVADO</h2>
+<button onclick="alert('Aimbot ON')">Aimbot</button>
+<button onclick="alert('Wallhack ON')">Wallhack</button>
+</div>
+
+<script>
+function entrar(){
+var u = document.getElementById("user").value;
+var p = document.getElementById("pass").value;
+
+if(u == "admin" && p == "1234"){
+document.body.innerHTML = document.getElementById("painel").innerHTML;
+}else{
+alert("Erro login");
+}
+}
+</script>
+
+</body>
+  </html>
